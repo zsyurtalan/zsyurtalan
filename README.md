@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Zeynep Sıla</h1>
-<h3 align="center">🌱This is where I strive to become a software developer</h3>
+<h3 align="center">🌱This is where I strive to satisfy my hunger</h3>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
